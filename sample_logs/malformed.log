@@ -1,0 +1,7 @@
+this is not a log line
+Dec 10 09:00:01 webserver sshd[1]: Accepted password for alice from 192.0.2.10 port 22 ssh2
+Dec 10 09:00:05 webserver sshd[1]: Failed password for bob from 999.999.1.1 port 22 ssh2
+random,garbage,here
+Dec 10 09:01:00 webserver sshd[1]: Failed password for bob from 192.0.2.11 port 22 ssh2
+2026-13-45 99:99:99,192.0.2.5,eve,failed
+Dec 10 09:02:00 webserver sshd[1]: Server listening on 0.0.0.0 port 22.

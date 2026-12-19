@@ -1,0 +1,11 @@
+Dec 10 09:00:00 webserver sshd[2201]: Accepted password for alice from 192.0.2.10 port 49822 ssh2
+Dec 10 09:25:00 webserver sshd[2201]: Accepted password for bob from 192.0.2.11 port 49822 ssh2
+Dec 10 09:50:00 webserver sshd[2201]: Accepted password for carol from 192.0.2.12 port 49822 ssh2
+Dec 10 10:15:00 webserver sshd[2201]: Accepted password for alice from 192.0.2.10 port 49822 ssh2
+Dec 10 10:40:00 webserver sshd[2201]: Accepted password for dave from 192.0.2.13 port 49822 ssh2
+Dec 10 11:05:00 webserver sshd[2201]: Accepted password for bob from 192.0.2.11 port 49822 ssh2
+Dec 10 10:10:00 webserver sshd[2201]: Failed password for bob from 192.0.2.11 port 52114 ssh2
+Dec 10 10:11:00 webserver sshd[2201]: Accepted password for bob from 192.0.2.11 port 49822 ssh2
+Dec 10 12:00:00 webserver sshd[2201]: Failed password for carol from 192.0.2.12 port 52114 ssh2
+Dec 10 12:01:00 webserver sshd[2201]: Accepted password for carol from 192.0.2.12 port 49822 ssh2
+Dec 10 13:00:00 webserver sshd[2201]: Connection closed by 192.0.2.10 port 50110 [preauth]
